@@ -65,7 +65,7 @@ It provides recruiters-style insights and improvement suggestions, helping stude
 ---
 
 ## 🎥 Demo
-[Watch Live Demo](YOUR_GOOGLE_DRIVE_LINK_HERE)  
+[Watch Live Demo](https://drive.google.com/file/d/1cxDNfOt2Puvv23fhev7RwItx7EMNiUbw/view?usp=drivesdk)  
 
 > The video shows the full workflow: entering a GitHub URL, generating the score, tier, and recruiter-style feedback.
 
